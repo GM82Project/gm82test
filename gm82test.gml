@@ -287,7 +287,7 @@
     __gm82test_ivi_event=event_type    
         
     if (argument0>=100000) if (instance_exists(argument0)) {
-        __gm82test_ivi_getting=id
+        __gm82test_ivi_getting=argument0
         return __gm82_inst_meta_count(argument0)
     }
     show_error("Error in function variable_instance_count: nonexisting instance ("+string(argument0)+")",0)
