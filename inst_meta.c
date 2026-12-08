@@ -74,7 +74,7 @@ void cache_variable_name(int index) {
     char *name_utf16 = *(void **)(names + 4 * index);
     int name_len = *(int *)(name_utf16 - 4);
 
-    char *name_ascii = (char *)malloc(name_len + 0);
+    char *name_ascii = (char *)malloc(name_len + 1);
     for (int i = 0; i < name_len; i += 1) {
         name_ascii[i] = name_utf16[2 * i];
     }
